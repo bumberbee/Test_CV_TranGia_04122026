@@ -4,16 +4,12 @@ Trang demo tiếng Việt để so sánh **luồng mẫu gửi ngay** và **lu�
 
 ## 1. Mở trang demo
 
-- Nhấp đúp [index.html](index.html) để mở bằng trình duyệt có bật JavaScript.
-- Trên máy đang làm bài, có thể nhập `file:///D:/Test_CV/index.html` vào thanh địa chỉ.
+1. Tải folder bài làm về máy. Nếu tải dạng ZIP, giải nén trước khi mở.
+2. Mở folder và nhấn đúp [index.html](index.html) để chạy bằng trình duyệt có bật JavaScript.
+3. Thử hai luồng theo mục 3 và 4, hoặc cuộn đến **Kiểm thử** rồi bấm **Chạy tất cả testcase** theo mục 5.
+
 - Không cần cài thư viện, chạy backend hoặc cấu hình API key. HTML, CSS và JavaScript nằm trong một file.
 - Desktop hiển thị hai luồng song song; điện thoại hiển thị lần lượt theo chiều dọc.
-
-Nếu triển khai GitHub Pages từ nhánh `main`, thư mục `/ (root)`, địa chỉ dự kiến là:
-
-<https://bumberbee.github.io/Test_CV_TranGia_04122026/>
-
-Địa chỉ trên chỉ hoạt động sau khi GitHub Pages được cấu hình và triển khai thành công.
 
 ## 2. Dữ liệu và kết quả tổng hợp
 
